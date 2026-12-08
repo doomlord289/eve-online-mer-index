@@ -6,6 +6,12 @@ This README is generated using data in `mer.json`, which is manually updated. If
 
 ## 2026
 
+### November 2026
+- News article: https://www.eveonline.com/news/view/monthly-economic-report-november-2026
+- Forum post: https://forums.eveonline.com/t/monthly-economic-report-november-2026/523512
+- Data: https://web.ccpgamescdn.com/aws/community/EVEOnline_MER_202611.zip
+- Everef Data Mirror: https://data.everef.net/ccp/mer/2026/EVEOnline_MER_202611.zip
+
 ### October 2026
 - News article: https://www.eveonline.com/news/view/monthly-economic-report-october-2026
 - Forum post: https://forums.eveonline.com/t/monthly-economic-report-october-2026/521793
